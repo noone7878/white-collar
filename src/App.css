@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.App {
+  text-align: center;
+}
+
+/* Custom utility classes */
+.progress-bar {
+  background: linear-gradient(to right, #3b82f6 var(--progress), #e5e7eb var(--progress));
+}

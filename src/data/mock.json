@@ -1,0 +1,222 @@
+{
+  "user": {
+    "id": 1,
+    "name": "Alex Johnson",
+    "role": "Manager"
+  },
+  "importantUpdates": [
+    {
+      "id": 101,
+      "title": "Client Approval Received",
+      "description": "Client X approved design changes for Project Orion.",
+      "timestamp": "2025-08-08T09:15:00",
+      "source": "slack",
+      "sourceChannel": "#project-orion"
+    },
+    {
+      "id": 102,
+      "title": "Budget Request",
+      "description": "Finance team requested an additional $2,000 for marketing.",
+      "timestamp": "2025-08-08T08:50:00",
+      "source": "jira",
+      "sourceChannel": "MKTG-245"
+    },
+    {
+      "id": 103,
+      "title": "New Message from Sarah",
+      "description": "Can we reschedule tomorrow's client call? Something urgent came up.",
+      "timestamp": "2025-08-08T08:30:00",
+      "source": "whatsapp",
+      "sourceChannel": "Sarah Chen"
+    },
+    {
+      "id": 104,
+      "title": "Sprint Planning Complete",
+      "description": "Development team completed sprint planning for Q4 features.",
+      "timestamp": "2025-08-08T07:45:00",
+      "source": "jira",
+      "sourceChannel": "DEV-156"
+    },
+    {
+      "id": 105,
+      "title": "Calendar Invite: All-Hands Meeting",
+      "description": "Monthly all-hands meeting scheduled for Friday at 2 PM.",
+      "timestamp": "2025-08-08T07:20:00",
+      "source": "outlook",
+      "sourceChannel": "Company Calendar"
+    },
+    {
+      "id": 106,
+      "title": "Design Review Comments",
+      "description": "3 new comments on the mobile app mockups from the design team.",
+      "timestamp": "2025-08-08T06:55:00",
+      "source": "figma",
+      "sourceChannel": "Mobile App V2"
+    }
+  ],
+  "recentProjects": [
+    {
+      "id": 201,
+      "name": "Project Orion",
+      "progress": 72,
+      "lastUpdated": "2025-08-07T18:30:00"
+    },
+    {
+      "id": 202,
+      "name": "Website Redesign",
+      "progress": 45,
+      "lastUpdated": "2025-08-07T15:00:00"
+    }
+  ],
+  "pendingApprovals": [
+    {
+      "id": 301,
+      "requestType": "Meeting Change",
+      "description": "Design review moved to 4 PM. Approve?",
+      "proposedTime": "2025-08-08T16:00:00"
+    },
+    {
+      "id": 302,
+      "requestType": "Document Approval",
+      "description": "Marketing plan draft ready for review.",
+      "proposedTime": null
+    }
+  ],
+  "calendar": [
+    {
+      "id": 401,
+      "title": "Team Standup",
+      "time": "2025-08-10T09:30:00",
+      "duration": "30m",
+      "location": "Zoom",
+      "type": "meeting",
+      "attendees": ["Alex Johnson", "Priya Patel", "Daniel Kim"]
+    },
+    {
+      "id": 402,
+      "title": "Design Review",
+      "time": "2025-08-10T14:00:00",
+      "duration": "1h",
+      "location": "Conference Room B",
+      "type": "meeting",
+      "attendees": ["Priya Patel", "Samantha Lee", "Client Rep"]
+    },
+    {
+      "id": 403,
+      "title": "Client Presentation",
+      "time": "2025-08-10T16:30:00",
+      "duration": "2h",
+      "location": "Main Conference Room",
+      "type": "presentation",
+      "attendees": ["Alex Johnson", "Samantha Lee", "Alpha Corp Team"]
+    },
+    {
+      "id": 404,
+      "title": "Project Atlas Sprint Planning",
+      "time": "2025-08-11T10:00:00",
+      "duration": "2h",
+      "location": "Development Room",
+      "type": "planning",
+      "attendees": ["Dev Team", "Samantha Lee", "Daniel Kim"]
+    },
+    {
+      "id": 405,
+      "title": "One-on-One with Sarah",
+      "time": "2025-08-11T15:00:00",
+      "duration": "45m",
+      "location": "Manager's Office",
+      "type": "1-on-1",
+      "attendees": ["Alex Johnson", "Sarah Chen"]
+    },
+    {
+      "id": 406,
+      "title": "Marketing Strategy Meeting",
+      "time": "2025-08-12T09:00:00",
+      "duration": "1h 30m",
+      "location": "Marketing Room",
+      "type": "strategy",
+      "attendees": ["Marketing Team", "Alex Johnson"]
+    },
+    {
+      "id": 407,
+      "title": "Budget Review",
+      "time": "2025-08-12T11:30:00",
+      "duration": "1h",
+      "location": "Finance Office",
+      "type": "review",
+      "attendees": ["Finance Team", "Alex Johnson", "Samantha Lee"]
+    },
+    {
+      "id": 408,
+      "title": "Team Lunch",
+      "time": "2025-08-12T13:00:00",
+      "duration": "1h",
+      "location": "Rooftop Terrace",
+      "type": "social",
+      "attendees": ["Entire Team"]
+    },
+    {
+      "id": 409,
+      "title": "Code Review Session",
+      "time": "2025-08-12T15:30:00",
+      "duration": "1h",
+      "location": "Development Room",
+      "type": "review",
+      "attendees": ["Daniel Kim", "Maria Lopez", "John Smith"]
+    },
+    {
+      "id": 410,
+      "title": "Weekly All-Hands",
+      "time": "2025-08-13T10:00:00",
+      "duration": "1h",
+      "location": "Main Auditorium",
+      "type": "all-hands",
+      "attendees": ["All Staff"]
+    },
+    {
+      "id": 411,
+      "title": "Client Check-in Call",
+      "time": "2025-08-13T14:00:00",
+      "duration": "30m",
+      "location": "Zoom",
+      "type": "client-call",
+      "attendees": ["Alex Johnson", "Beta Systems Team"]
+    },
+    {
+      "id": 412,
+      "title": "UX Research Presentation",
+      "time": "2025-08-13T16:00:00",
+      "duration": "45m",
+      "location": "Design Studio",
+      "type": "presentation",
+      "attendees": ["Priya Patel", "Design Team", "Stakeholders"]
+    },
+    {
+      "id": 413,
+      "title": "Project Retrospective",
+      "time": "2025-08-14T09:30:00",
+      "duration": "1h 30m",
+      "location": "Conference Room A",
+      "type": "retrospective",
+      "attendees": ["Project Atlas Team"]
+    },
+    {
+      "id": 414,
+      "title": "Vendor Meeting",
+      "time": "2025-08-14T14:30:00",
+      "duration": "1h",
+      "location": "Executive Conference Room",
+      "type": "vendor",
+      "attendees": ["Alex Johnson", "Procurement Team", "CloudTech Vendors"]
+    },
+    {
+      "id": 415,
+      "title": "End of Week Social Hour",
+      "time": "2025-08-14T17:00:00",
+      "duration": "2h",
+      "location": "Office Lounge",
+      "type": "social",
+      "attendees": ["All Team Members"]
+    }
+  ]
+}
