@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/white-collar/static/css/main.139e104e.css",
+    "main.js": "/white-collar/static/js/main.599b9147.js",
+    "index.html": "/white-collar/index.html",
+    "main.139e104e.css.map": "/white-collar/static/css/main.139e104e.css.map",
+    "main.599b9147.js.map": "/white-collar/static/js/main.599b9147.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.139e104e.css",
+    "static/js/main.599b9147.js"
+  ]
+}
